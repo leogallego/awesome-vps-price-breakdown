@@ -18,6 +18,12 @@ Providers:
 * [Hetzner](https://www.hetzner.com/cloud)
 * [Scaleway/Online.net](https://www.scaleway.com/pricing/)
 
+### See also
+
+* [VPS Price Index](https://github.com/p32929/vps-price-index) — the same providers, but the numbers are pulled straight from each
+  provider's own public pricing API and rebuilt daily, so they can be used to check this table
+  when a tier changes. Raw dataset is CC0 JSON. ([live table](https://p32929.github.io/vps-price-index/))
+
 ## Contributing
 
 Keeping the list updated is easier if everyone contributes.
