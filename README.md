@@ -9,6 +9,8 @@
 This is a list of providers with VPS or dedicated services you can use to host your projects.
 The list is a work in progress (WIP), you can contribute reading the [contribute] section.
 
+**Price freshness:** Many table entries were checked in 2019 or 2021. Verify current prices, resources, taxes and billing terms directly with the provider before ordering. For another dated comparison, see [VPNSmith VPS Price Tracker](https://www.vpnsmith.com/en/tools/vps-price-tracker), which includes affiliate links.
+
 Providers:
 * [DigitalOcean](https://www.digitalocean.com/pricing/)
 * [Amazon AWS LightSail](https://aws.amazon.com/lightsail/pricing/)
